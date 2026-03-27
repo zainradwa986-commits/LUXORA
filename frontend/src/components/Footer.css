@@ -1,0 +1,91 @@
+.footer {
+    background: var(--bg-secondary);
+    border-top: 1px solid var(--border-light);
+    padding-top: 100px;
+    margin-top: auto;
+}
+
+.footer-content {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr 1.5fr;
+    gap: 60px;
+    margin-bottom: 80px;
+}
+
+.brand-section h2 {
+    font-family: var(--font-serif);
+    font-size: 2.2rem;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 24px;
+}
+
+.footer-section h3 {
+    font-family: var(--font-sans);
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: var(--accent-color);
+    margin-bottom: 30px;
+    font-weight: 600;
+}
+
+.social-links {
+    display: flex;
+    gap: 16px;
+}
+
+.social-links a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 48px;
+    height: 48px;
+    border: 1px solid var(--border-light);
+    background: var(--bg-glass);
+    color: var(--text-muted);
+    transition: var(--transition-bounce);
+}
+
+.social-links a:hover {
+    background: var(--accent-color);
+    color: #000;
+    border-color: var(--accent-color);
+    transform: translateY(-5px);
+}
+
+.links-section ul {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.links-section a {
+    color: var(--text-muted);
+    font-size: 1.05rem;
+}
+
+.links-section a:hover {
+    color: var(--primary-color);
+    padding-left: 8px;
+}
+
+.contact-section li {
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+    color: var(--text-muted);
+    font-size: 1.05rem;
+}
+
+.contact-section li svg {
+    color: var(--accent-color);
+    margin-top: 4px;
+}
+
+.footer-bottom {
+    text-align: center;
+    padding: 30px 0;
+    border-top: 1px solid var(--border-light);
+    color: var(--text-muted);
+}

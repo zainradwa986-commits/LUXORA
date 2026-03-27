@@ -1,0 +1,22 @@
+const mysql = require('mysql2/promise');
+require('dotenv').config();
+
+async function check() {
+    try {
+        const pool = mysql.createPool({
+            host: process.env.DB_HOST || 'localhost',
+            user: process.env.DB_USER || 'root',
+            password: process.env.DB_PASSWORD || '',
+            database: process.env.DB_NAME || 'luxora_db'
+        });
+
+        const [rows] = await pool.query('SELECT id, name, image FROM products WHERE name LIKE "%Necklace%" OR name LIKE "%Cufflinks%"');
+        console.log(JSON.stringify(rows, null, 2));
+
+        process.exit(0);
+    } catch (err) {
+        console.error(err);
+        process.exit(1);
+    }
+}
+check();
